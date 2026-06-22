@@ -1,0 +1,761 @@
+# Zebvix Exchange Enterprise Prompt 12
+# Enterprise Spot Trading UI (Desktop + Tablet + Mobile)
+# Binance-Level Professional Trading Terminal
+
+Continue the existing Zebvix Exchange project.
+
+Do NOT regenerate previous modules.
+
+Only implement the complete Enterprise Spot Trading User Interface.
+
+This module must integrate seamlessly with Prompts 1–11.
+
+This is NOT a demo.
+
+Generate production-ready UI, components, APIs integration, responsive layouts, animations, accessibility, loading states, error handling, and enterprise UX.
+
+Do NOT copy Binance, Bybit, OKX or Coinbase UI.
+
+Create a completely original Zebvix trading experience inspired by modern fintech best practices.
+
+====================================================
+MAIN OBJECTIVE
+====================================================
+
+Create the best Spot Trading Interface.
+
+Desktop First
+
+Tablet Optimized
+
+Mobile First
+
+Responsive
+
+Professional
+
+Low Latency
+
+Real Time
+
+====================================================
+DESKTOP LAYOUT
+====================================================
+
+Professional 4K Layout
+
+Header
+
+Market Tabs
+
+TradingView
+
+Depth Chart
+
+Order Book
+
+Recent Trades
+
+Buy Sell Panel
+
+Market Info
+
+Asset Panel
+
+Open Orders
+
+Order History
+
+Trade History
+
+Wallet
+
+Portfolio
+
+News Widget
+
+Announcements
+
+Resizable Panels
+
+Fullscreen
+
+Draggable Panels
+
+====================================================
+HEADER
+====================================================
+
+Exchange Logo
+
+Search
+
+Markets
+
+Spot
+
+Futures
+
+Earn
+
+P2P
+
+Launchpad
+
+Wallet
+
+Orders
+
+Notifications
+
+Language
+
+Theme
+
+Profile
+
+Support
+
+====================================================
+MARKET SELECTOR
+====================================================
+
+Categories
+
+Favorites
+
+Recently Viewed
+
+Trending
+
+Top Volume
+
+New Listings
+
+Search
+
+Filters
+
+Sorting
+
+====================================================
+MARKET OVERVIEW
+====================================================
+
+Display
+
+Pair
+
+Last Price
+
+24H Change
+
+24H High
+
+24H Low
+
+24H Volume
+
+Market Cap
+
+Funding Placeholder
+
+Market Status
+
+====================================================
+TRADINGVIEW
+====================================================
+
+Advanced TradingView
+
+Indicators
+
+Drawing Tools
+
+Timeframes
+
+Fullscreen
+
+Dark
+
+Light
+
+Crosshair
+
+Price Alerts
+
+Screenshot
+
+====================================================
+ORDER BOOK
+====================================================
+
+Professional Layout
+
+Bid
+
+Ask
+
+Spread
+
+Best Bid
+
+Best Ask
+
+Depth
+
+Aggregation
+
+Precision Selector
+
+Volume
+
+Total
+
+Real Time Updates
+
+WebSocket
+
+====================================================
+DEPTH CHART
+====================================================
+
+Real Time
+
+Buy Depth
+
+Sell Depth
+
+Spread
+
+Zoom
+
+Hover Tooltip
+
+Responsive
+
+====================================================
+RECENT TRADES
+====================================================
+
+Price
+
+Amount
+
+Time
+
+Side
+
+Maker
+
+Taker
+
+Live Updates
+
+====================================================
+ORDER FORM
+====================================================
+
+Tabs
+
+Limit
+
+Market
+
+Stop
+
+Stop Limit
+
+Advanced Placeholder
+
+Fields
+
+Price
+
+Quantity
+
+Total
+
+Percentage Slider
+
+25%
+
+50%
+
+75%
+
+100%
+
+Estimated Fee
+
+Available Balance
+
+Validation
+
+Error Handling
+
+====================================================
+BUY PANEL
+====================================================
+
+Green Theme
+
+Estimated Cost
+
+Available Balance
+
+Submit
+
+Order Confirmation
+
+====================================================
+SELL PANEL
+====================================================
+
+Red Theme
+
+Estimated Receive
+
+Available Balance
+
+Submit
+
+Order Confirmation
+
+====================================================
+PORTFOLIO
+====================================================
+
+Assets
+
+Available
+
+Locked
+
+PnL
+
+Today's PnL
+
+Allocation
+
+====================================================
+OPEN ORDERS
+====================================================
+
+Order ID
+
+Pair
+
+Type
+
+Side
+
+Price
+
+Quantity
+
+Filled
+
+Remaining
+
+Time
+
+Cancel
+
+Cancel All
+
+====================================================
+ORDER HISTORY
+====================================================
+
+Search
+
+Filter
+
+Export
+
+Pagination
+
+====================================================
+TRADE HISTORY
+====================================================
+
+Executed Trades
+
+Fee
+
+Price
+
+Quantity
+
+Time
+
+Export
+
+====================================================
+MARKET INFORMATION
+====================================================
+
+Coin Information
+
+Website
+
+Explorer
+
+Whitepaper
+
+Supply
+
+Market Cap
+
+Circulating Supply
+
+Max Supply
+
+Tags
+
+====================================================
+WATCHLIST
+====================================================
+
+Favorite Markets
+
+Pinned Markets
+
+Drag Drop
+
+Sorting
+
+====================================================
+PRICE ALERTS
+====================================================
+
+Create Alert
+
+Delete Alert
+
+Edit Alert
+
+Popup
+
+Email
+
+SMS
+
+Push Placeholder
+
+====================================================
+SEARCH
+====================================================
+
+Instant Search
+
+Coins
+
+Pairs
+
+Markets
+
+====================================================
+RESPONSIVE
+====================================================
+
+Desktop
+
+2560px
+
+1920px
+
+1600px
+
+1440px
+
+1366px
+
+Tablet
+
+Landscape
+
+Portrait
+
+Mobile
+
+Android
+
+iPhone
+
+Foldables
+
+====================================================
+MOBILE TRADING UI
+====================================================
+
+Bottom Navigation
+
+Markets
+
+Trade
+
+Orders
+
+Wallet
+
+Profile
+
+Compact Order Book
+
+Compact Chart
+
+Swipe Navigation
+
+Gesture Support
+
+Floating Buy Sell Button
+
+====================================================
+TABLET UI
+====================================================
+
+Split View
+
+Landscape
+
+Portrait
+
+Resizable Panels
+
+====================================================
+THEMES
+====================================================
+
+Dark
+
+Light
+
+Auto
+
+Dynamic Accent
+
+====================================================
+ANIMATIONS
+====================================================
+
+Apple Level Motion
+
+Smooth Transition
+
+Skeleton Loading
+
+Number Animation
+
+Hover Effects
+
+Loading Indicators
+
+Micro Interactions
+
+====================================================
+STATE MANAGEMENT
+====================================================
+
+React Query
+
+Zustand
+
+Optimistic Updates
+
+Realtime Sync
+
+Offline Cache
+
+====================================================
+ERROR HANDLING
+====================================================
+
+Empty States
+
+Retry
+
+Reconnect
+
+Network Lost
+
+API Error
+
+Validation
+
+====================================================
+WEBSOCKET
+====================================================
+
+Ticker
+
+Trades
+
+Order Book
+
+Orders
+
+Portfolio
+
+Wallet
+
+Notifications
+
+Heartbeat
+
+Reconnect
+
+====================================================
+API INTEGRATION
+====================================================
+
+/api/v1/market
+
+/api/v1/orderbook
+
+/api/v1/order
+
+/api/v1/trade
+
+/api/v1/wallet
+
+/api/v1/portfolio
+
+/api/v1/history
+
+====================================================
+ADMIN CONTROL
+====================================================
+
+Everything configurable.
+
+Enable
+
+Disable
+
+TradingView
+
+Depth Chart
+
+Recent Trades
+
+Order Book
+
+Portfolio
+
+Announcements
+
+Market News
+
+Price Alerts
+
+Favorite Markets
+
+Theme
+
+Colors
+
+Order Types
+
+Trading Modes
+
+Maintenance Banner
+
+Risk Warning
+
+Popup Messages
+
+====================================================
+ACCESSIBILITY
+====================================================
+
+Keyboard Navigation
+
+ARIA
+
+High Contrast
+
+Screen Reader
+
+Font Scaling
+
+====================================================
+PERFORMANCE
+====================================================
+
+60 FPS
+
+Lazy Loading
+
+Virtual Lists
+
+Memoization
+
+Code Splitting
+
+Optimized Rendering
+
+WebSocket Optimization
+
+====================================================
+TESTING
+====================================================
+
+Unit Tests
+
+Component Tests
+
+Responsive Tests
+
+Accessibility Tests
+
+Performance Tests
+
+====================================================
+DELIVERABLES
+====================================================
+
+Generate
+
+Complete Spot Trading Screen
+
+Reusable Components
+
+Responsive Layout
+
+Desktop UI
+
+Tablet UI
+
+Mobile UI
+
+Trading Components
+
+Loading States
+
+Error States
+
+Animations
+
+Theme Support
+
+Documentation
+
+====================================================
+IMPORTANT
+====================================================
+
+Build a completely original Zebvix Spot Trading interface.
+
+Do not copy any existing exchange.
+
+Use enterprise UI architecture.
+
+Integrate seamlessly with Prompts 1–11.
+
+Every feature must be configurable from the Admin Panel.
+
+Generate production-quality code only.
+
+The final result should be a world-class professional trading terminal optimized for speed, usability, accessibility, scalability, and millions of users.
