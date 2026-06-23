@@ -192,6 +192,9 @@ function Router() {
       </Route>
 
       {/* Advanced Trading Routes */}
+      <Route path="/futures/:symbol">
+        <ProtectedRoute><FuturesPage /></ProtectedRoute>
+      </Route>
       <Route path="/futures">
         <ProtectedRoute><FuturesPage /></ProtectedRoute>
       </Route>
