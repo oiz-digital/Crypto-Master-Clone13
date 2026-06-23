@@ -1,0 +1,783 @@
+# Zebvix Exchange Enterprise Prompt 13
+# Enterprise Futures Trading Terminal (Desktop + Tablet + Mobile)
+# Professional Derivatives Trading Platform
+
+Continue the existing Zebvix Exchange project.
+
+Do NOT regenerate previous modules.
+
+Implement the complete Enterprise Futures Trading Platform.
+
+Integrate seamlessly with Prompts 1–12.
+
+Generate production-ready enterprise code only.
+
+This module must support millions of users, low latency, professional UX and institutional-grade trading.
+
+Do NOT copy Binance, Bybit, OKX or any other exchange.
+
+Create a completely original Zebvix Futures experience.
+
+====================================================
+MAIN OBJECTIVE
+====================================================
+
+Build a professional Futures Trading Terminal.
+
+Desktop First
+
+Tablet Optimized
+
+Mobile Optimized
+
+Low Latency
+
+Realtime
+
+Responsive
+
+Institutional Grade
+
+====================================================
+FUTURES DASHBOARD
+====================================================
+
+Create
+
+Portfolio Summary
+
+Available Balance
+
+Margin Balance
+
+Cross Margin
+
+Isolated Margin
+
+Open Positions
+
+Today's PnL
+
+Unrealized PnL
+
+Realized PnL
+
+Funding Fees
+
+Wallet Balance
+
+Quick Actions
+
+====================================================
+HEADER
+====================================================
+
+Markets
+
+Spot
+
+Futures
+
+Earn
+
+P2P
+
+Copy Trading
+
+AI Trading
+
+Notifications
+
+Wallet
+
+Orders
+
+Support
+
+Theme
+
+Language
+
+Profile
+
+====================================================
+MARKET SELECTOR
+====================================================
+
+Search
+
+Favorites
+
+Recently Viewed
+
+Trending
+
+Top Volume
+
+Top Gainers
+
+Top Losers
+
+USDT Futures
+
+Coin Futures
+
+Categories
+
+====================================================
+FUTURES CHART
+====================================================
+
+TradingView Advanced
+
+Indicators
+
+Drawing Tools
+
+Fullscreen
+
+Crosshair
+
+Price Alerts
+
+Multi Timeframe
+
+Screenshot
+
+Dark Theme
+
+Light Theme
+
+====================================================
+ORDER BOOK
+====================================================
+
+Real Time
+
+Bid
+
+Ask
+
+Spread
+
+Depth
+
+Aggregation
+
+Best Bid
+
+Best Ask
+
+Live Updates
+
+====================================================
+RECENT TRADES
+====================================================
+
+Price
+
+Quantity
+
+Direction
+
+Timestamp
+
+Maker
+
+Taker
+
+====================================================
+DEPTH CHART
+====================================================
+
+Live Depth
+
+Bid Volume
+
+Ask Volume
+
+Spread
+
+Interactive
+
+====================================================
+ORDER ENTRY
+====================================================
+
+Support
+
+Limit
+
+Market
+
+Stop Market
+
+Stop Limit
+
+Take Profit
+
+Stop Loss
+
+Trailing Stop Placeholder
+
+Reduce Only
+
+Post Only
+
+IOC
+
+FOK
+
+====================================================
+POSITION MODE
+====================================================
+
+One Way
+
+Hedge Mode
+
+Switch Position Mode
+
+====================================================
+MARGIN MODE
+====================================================
+
+Cross
+
+Isolated
+
+Change Margin Mode
+
+====================================================
+LEVERAGE
+====================================================
+
+Adjust Leverage
+
+1x
+
+2x
+
+3x
+
+5x
+
+10x
+
+20x
+
+50x
+
+75x
+
+100x
+
+125x
+
+Admin Configurable
+
+====================================================
+ORDER FORM
+====================================================
+
+Price
+
+Quantity
+
+Contract Size
+
+Estimated Fee
+
+Margin Required
+
+Liquidation Price
+
+Position Value
+
+Risk Warning
+
+Available Balance
+
+Buy Long
+
+Sell Short
+
+====================================================
+OPEN POSITIONS
+====================================================
+
+Symbol
+
+Side
+
+Entry Price
+
+Mark Price
+
+Liquidation Price
+
+Leverage
+
+Margin Mode
+
+Margin
+
+PnL
+
+ROI
+
+Funding
+
+Close Position
+
+====================================================
+POSITION MANAGEMENT
+====================================================
+
+Increase Position
+
+Reduce Position
+
+Close Position
+
+Reverse Position
+
+Partial Close
+
+Close All
+
+====================================================
+TPSL
+====================================================
+
+Take Profit
+
+Stop Loss
+
+Trailing Stop Placeholder
+
+Risk Reward Ratio
+
+Estimated Profit
+
+Estimated Loss
+
+====================================================
+OPEN ORDERS
+====================================================
+
+Current Orders
+
+Pending Orders
+
+Conditional Orders
+
+Trigger Orders
+
+Cancel
+
+Modify
+
+Cancel All
+
+====================================================
+ORDER HISTORY
+====================================================
+
+Search
+
+Filter
+
+Export
+
+Pagination
+
+====================================================
+TRADE HISTORY
+====================================================
+
+Execution History
+
+Fees
+
+Funding
+
+PnL
+
+Exports
+
+====================================================
+FUNDING RATE
+====================================================
+
+Current Funding
+
+Next Funding
+
+Countdown
+
+History
+
+Estimated Funding
+
+====================================================
+MARK PRICE
+====================================================
+
+Mark Price
+
+Index Price
+
+Last Price
+
+Premium Index
+
+====================================================
+LIQUIDATION
+====================================================
+
+Liquidation Price
+
+Maintenance Margin
+
+Margin Ratio
+
+Warning
+
+Liquidation History
+
+====================================================
+PORTFOLIO
+====================================================
+
+Assets
+
+Margin
+
+Available
+
+Locked
+
+PnL
+
+Performance
+
+====================================================
+RISK PANEL
+====================================================
+
+Risk Level
+
+Margin Ratio
+
+Available Margin
+
+Maintenance Margin
+
+Liquidation Warning
+
+====================================================
+WATCHLIST
+====================================================
+
+Favorite Futures
+
+Pinned Markets
+
+Sorting
+
+====================================================
+ALERTS
+====================================================
+
+Price Alert
+
+Funding Alert
+
+Liquidation Alert
+
+Margin Alert
+
+Position Alert
+
+====================================================
+RESPONSIVE DESIGN
+====================================================
+
+Desktop
+
+4K
+
+Ultra Wide
+
+Laptop
+
+Tablet
+
+Landscape
+
+Portrait
+
+Android
+
+iPhone
+
+Foldables
+
+====================================================
+MOBILE FUTURES UI
+====================================================
+
+Bottom Navigation
+
+Markets
+
+Trade
+
+Positions
+
+Orders
+
+Wallet
+
+Swipe Navigation
+
+Gesture Support
+
+Floating Trade Button
+
+Compact Order Book
+
+Compact Position Panel
+
+====================================================
+TABLET UI
+====================================================
+
+Dual Panel Layout
+
+Landscape Optimized
+
+Portrait Optimized
+
+====================================================
+ANIMATIONS
+====================================================
+
+Apple-Level Motion
+
+Smooth Animations
+
+Skeleton Loading
+
+Realtime Number Animation
+
+Micro Interactions
+
+====================================================
+WEBSOCKET
+====================================================
+
+Live Price
+
+Live Positions
+
+Live Orders
+
+Live PnL
+
+Live Funding
+
+Live Liquidation Warning
+
+Live Notifications
+
+Reconnect
+
+Heartbeat
+
+====================================================
+API
+====================================================
+
+/api/v1/futures
+
+/api/v1/futures/order
+
+/api/v1/futures/position
+
+/api/v1/futures/history
+
+/api/v1/futures/funding
+
+/api/v1/futures/leverage
+
+/api/v1/futures/risk
+
+====================================================
+ADMIN CONTROL CENTER
+====================================================
+
+Everything configurable.
+
+Enable
+
+Disable
+
+Futures Trading
+
+Cross Margin
+
+Isolated Margin
+
+Maximum Leverage
+
+Funding Rate
+
+Funding Interval
+
+Maintenance Margin
+
+Liquidation Rules
+
+Order Types
+
+Risk Limits
+
+Position Limits
+
+Contract Size
+
+Trading Fees
+
+Maker Fees
+
+Taker Fees
+
+Insurance Fund
+
+Emergency Halt
+
+Maintenance Banner
+
+Popup
+
+Trading Hours
+
+====================================================
+RISK MANAGEMENT
+====================================================
+
+Position Limit
+
+Exposure Limit
+
+Margin Validation
+
+Risk Score
+
+Liquidation Engine Ready
+
+Circuit Breaker
+
+Auto Risk Reduction Placeholder
+
+====================================================
+ACCESSIBILITY
+====================================================
+
+Keyboard Navigation
+
+Screen Reader
+
+ARIA
+
+High Contrast
+
+Responsive Fonts
+
+====================================================
+PERFORMANCE
+====================================================
+
+Realtime Updates
+
+60 FPS
+
+Virtual Lists
+
+Memoization
+
+Optimized Rendering
+
+Lazy Loading
+
+WebSocket Optimization
+
+====================================================
+TESTING
+====================================================
+
+Unit Tests
+
+Component Tests
+
+API Tests
+
+WebSocket Tests
+
+Responsive Tests
+
+Accessibility Tests
+
+Performance Tests
+
+====================================================
+DELIVERABLES
+====================================================
+
+Generate
+
+Professional Futures Terminal
+
+Desktop UI
+
+Tablet UI
+
+Mobile UI
+
+Reusable Components
+
+Trading Components
+
+Position Components
+
+Risk Components
+
+Responsive Layout
+
+Animations
+
+Loading States
+
+Error States
+
+Theme Support
+
+Documentation
+
+====================================================
+IMPORTANT
+====================================================
+
+Generate only enterprise production-quality code.
+
+Never use demo UI.
+
+Never use mock trading logic.
+
+Never copy Binance, Bybit, OKX, Bitget or any other exchange.
+
+Build an original Zebvix Futures experience with premium UX, institutional-grade functionality, enterprise architecture, responsive design, and full Admin Panel control.
+
+Every setting must be manageable from the Admin Panel without changing code whenever possible.

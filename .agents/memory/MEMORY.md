@@ -1,0 +1,2 @@
+- [Rate limiter IPv6 fix](rate-limit-ipv6.md) — use `ipKeyGenerator(req)` from express-rate-limit, never `req.ip` directly
+- [Trade UI architecture](trade-ui-arch.md) — Zustand store + WebSocket hook pattern for enterprise trading terminal
