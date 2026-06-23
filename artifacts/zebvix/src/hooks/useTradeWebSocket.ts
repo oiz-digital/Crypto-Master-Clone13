@@ -12,11 +12,6 @@ interface WsTicker {
   openPrice: string;
 }
 
-interface WsOrderBookEntry {
-  price: string;
-  quantity: string;
-}
-
 interface WsOrderBook {
   symbol: string;
   bids: [string, string][];
@@ -33,12 +28,26 @@ interface WsTrade {
   executedAt: string;
 }
 
+export interface LiquidationAlert {
+  positionId: string;
+  symbol: string;
+  side: string;
+  size: string;
+  entryPrice: string;
+  liquidationPrice: string;
+  markPrice: string;
+  lossAmount: string;
+  pnlStr: string;
+  ts: number;
+}
+
 export interface TradeWsData {
   ticker: WsTicker | null;
   orderBook: WsOrderBook | null;
   recentTrades: WsTrade[];
   connected: boolean;
   connecting: boolean;
+  liquidationAlert: LiquidationAlert | null;
 }
 
 export function useTradeWebSocket(symbol: string): TradeWsData {
@@ -50,6 +59,7 @@ export function useTradeWebSocket(symbol: string): TradeWsData {
   const [recentTrades, setRecentTrades] = useState<WsTrade[]>([]);
   const [connected, setConnected] = useState(false);
   const [connecting, setConnecting] = useState(false);
+  const [liquidationAlert, setLiquidationAlert] = useState<LiquidationAlert | null>(null);
   const symbolRef = useRef(symbol);
   symbolRef.current = symbol;
 
@@ -70,23 +80,55 @@ export function useTradeWebSocket(symbol: string): TradeWsData {
         setConnected(true);
         setConnecting(false);
         const sym = symbolRef.current;
-        socket.send(JSON.stringify({ type: "subscribe", channels: ["ticker", "orderbook", "trades"], symbol: sym }));
+        socket.send(JSON.stringify({
+          type: "subscribe",
+          channels: ["ticker", "orderbook", "trades", "orders", "notification"],
+          symbol: sym,
+        }));
         heartbeatTimer.current = setInterval(() => {
-          if (socket.readyState === WebSocket.OPEN) socket.send(JSON.stringify({ type: "ping" }));
-        }, 25000);
+          if (socket.readyState === WebSocket.OPEN) {
+            socket.send(JSON.stringify({ type: "ping" }));
+          }
+        }, 25_000);
       };
 
       socket.onmessage = (event) => {
         try {
           const msg = JSON.parse(event.data);
-          if (msg.type === "ticker" && msg.data) setTicker(msg.data);
-          else if (msg.type === "orderbook" && msg.data) setOrderBook(msg.data);
-          else if (msg.type === "trade" && msg.data) {
-            setRecentTrades((prev) => [msg.data, ...prev].slice(0, 50));
-          } else if (msg.type === "trades" && Array.isArray(msg.data)) {
-            setRecentTrades(msg.data.slice(0, 50));
+          switch (msg.type) {
+            case "ticker":
+              if (msg.data) setTicker(msg.data);
+              break;
+            case "orderbook":
+              if (msg.data) setOrderBook(msg.data);
+              break;
+            case "delta":
+              if (msg.data?.bids || msg.data?.asks) {
+                setOrderBook((prev) => prev ? {
+                  ...prev,
+                  bids: msg.data.bids ?? prev.bids,
+                  asks: msg.data.asks ?? prev.asks,
+                  lastUpdateId: msg.data.lastUpdateId ?? prev.lastUpdateId,
+                } : msg.data);
+              }
+              break;
+            case "trade":
+              if (msg.data) setRecentTrades((prev) => [msg.data, ...prev].slice(0, 50));
+              break;
+            case "trades":
+              if (Array.isArray(msg.data)) setRecentTrades(msg.data.slice(0, 50));
+              break;
+            case "liquidation":
+              if (msg.data) {
+                setLiquidationAlert(msg.data as LiquidationAlert);
+                // Auto-clear after 30s
+                setTimeout(() => setLiquidationAlert(null), 30_000);
+              }
+              break;
+            default:
+              break;
           }
-        } catch {}
+        } catch { /* ignore parse errors */ }
       };
 
       socket.onerror = () => { setConnected(false); setConnecting(false); };
@@ -95,11 +137,11 @@ export function useTradeWebSocket(symbol: string): TradeWsData {
         setConnected(false);
         setConnecting(false);
         if (heartbeatTimer.current) clearInterval(heartbeatTimer.current);
-        reconnectTimer.current = setTimeout(connect, 3000);
+        reconnectTimer.current = setTimeout(connect, 3_000);
       };
     } catch {
       setConnecting(false);
-      reconnectTimer.current = setTimeout(connect, 3000);
+      reconnectTimer.current = setTimeout(connect, 3_000);
     }
   }, []);
 
@@ -122,5 +164,5 @@ export function useTradeWebSocket(symbol: string): TradeWsData {
     setRecentTrades([]);
   }, [symbol]);
 
-  return { ticker, orderBook, recentTrades, connected, connecting };
+  return { ticker, orderBook, recentTrades, connected, connecting, liquidationAlert };
 }

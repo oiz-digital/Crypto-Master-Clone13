@@ -276,6 +276,55 @@ class WsGateway {
       }
     });
 
+    // Futures position liquidated → notify user + admin
+    eventBus.on("futures:liquidated", (evt) => {
+      const pnlNum = parseFloat(evt.lossAmount);
+      const pnlStr = pnlNum >= 0 ? `+${pnlNum.toFixed(4)}` : pnlNum.toFixed(4);
+      // User alert
+      this.broadcastToUser(evt.userId, {
+        type: "liquidation",
+        data: {
+          positionId: evt.positionId,
+          symbol: evt.symbol,
+          side: evt.side,
+          size: evt.size,
+          entryPrice: evt.entryPrice,
+          liquidationPrice: evt.liquidationPrice,
+          markPrice: evt.markPrice,
+          lossAmount: evt.lossAmount,
+          pnlStr,
+          ts: evt.ts,
+        },
+      });
+      // Notification channel (bell icon in UI)
+      this.broadcastToUser(evt.userId, {
+        type: "notification",
+        data: {
+          id: `liq-${evt.positionId}`,
+          title: "Position Liquidated",
+          body: `Your ${evt.side.toUpperCase()} ${evt.symbol} position was liquidated at $${parseFloat(evt.markPrice).toFixed(2)}. PnL: ${pnlStr} USDT`,
+          type: "liquidation",
+          severity: "critical",
+          ts: evt.ts,
+        },
+      });
+      // Admin monitoring
+      this.broadcastAdmin({
+        type: "engine_event",
+        data: {
+          event: "futures_liquidated",
+          positionId: evt.positionId,
+          userId: evt.userId,
+          symbol: evt.symbol,
+          side: evt.side,
+          markPrice: evt.markPrice,
+          liquidationPrice: evt.liquidationPrice,
+          lossAmount: evt.lossAmount,
+          ts: evt.ts,
+        },
+      });
+    });
+
     // Market halted → broadcast to all + admin channel
     eventBus.on("market:halted", (evt) => {
       const msg = { type: "market_status" as const, data: { symbol: evt.symbol, status: "halted", reason: evt.reason } };

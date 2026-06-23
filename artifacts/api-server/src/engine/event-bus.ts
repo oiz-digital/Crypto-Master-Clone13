@@ -1,6 +1,19 @@
 import { EventEmitter } from "events";
 import type { TradeResult, BookOrder, OrderBookDelta, MarketTicker, MatchResult } from "./types";
 
+export interface LiquidationEvent {
+  positionId: string;
+  userId: string;
+  symbol: string;
+  side: string;
+  size: string;
+  entryPrice: string;
+  liquidationPrice: string;
+  markPrice: string;
+  lossAmount: string;
+  ts: number;
+}
+
 export interface EngineEvents {
   "trade:executed": TradeResult;
   "order:created": BookOrder;
@@ -13,6 +26,7 @@ export interface EngineEvents {
   "market:resumed": { symbol: string };
   "wallet:updated": { userId: string; coin: string; available: string; locked: string };
   "engine:error": { context: string; error: Error };
+  "futures:liquidated": LiquidationEvent;
 }
 
 type EventKey = keyof EngineEvents;

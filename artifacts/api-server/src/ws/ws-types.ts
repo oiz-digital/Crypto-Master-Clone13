@@ -14,7 +14,8 @@ export type WsOutboundType =
   | "ticker" | "trade" | "order" | "wallet" | "portfolio"
   | "notification" | "heartbeat" | "pong" | "error" | "auth_ok" | "recovery"
   | "engine_event" | "feature_flag" | "admin_trade" | "admin_order" | "market_status"
-  | "system_alert" | "admin_action" | "admin_broadcast";
+  | "system_alert" | "admin_action" | "admin_broadcast"
+  | "liquidation" | "futures_position";
 
 export interface WsInbound {
   type: WsInboundType;
