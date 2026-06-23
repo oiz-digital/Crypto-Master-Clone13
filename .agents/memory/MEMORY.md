@@ -1,2 +1,3 @@
 - [Rate limiter IPv6 fix](rate-limit-ipv6.md) — use `ipKeyGenerator(req)` from express-rate-limit, never `req.ip` directly
-- [Trade UI architecture](trade-ui-arch.md) — Zustand store + WebSocket hook pattern for enterprise trading terminal
+- [Trade UI architecture](trade-ui-arch.md) — Zustand store + WebSocket hook pattern for enterprise spot trading terminal
+- [Futures Terminal architecture](futures-terminal.md) — perpetuals terminal: useFuturesStore, per-symbol leverage/margin, no OpenAPI hooks (uses apiClient directly)
